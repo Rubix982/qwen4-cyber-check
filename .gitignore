@@ -1,0 +1,11 @@
+.venv/
+data/
+*.pyc
+__pycache__/
+runs/
+
+# drafts and sources of the write-up page; the built page lives in open-concept-lab (security/cyber-rl-tests)
+page/
+page-flap/
+page-text.md
+writeup-draft.md
